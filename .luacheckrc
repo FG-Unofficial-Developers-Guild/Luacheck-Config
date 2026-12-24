@@ -488,7 +488,7 @@ stds.fgfunctions = {
   }
 }
 
-std = 'lua51+fg+fgfunctions+advancedcritfumblebmos+advanceditemactionsrmilmineandbmos+arcanewardryanhagelstrom+attackonhiteffectssoxmax+bettercombateffectsryanhagelstromcontributionmeanduniquebmos+chataestheticsconfiguratordrowbe+clock24houralanrockid+clockadjusterpr6i6e6stbmospokeycameanduniquecorunkailandjustinfreitas+coinsweightbmos+contaminatedryanhagelstrom+corerpg+customizeditemgeneratorfaelwenwithmodificationsbyrmilmineandbmos+dnd2e+dnd35e+dnd4e+dnd5e+drainandpermanentbonusesbmos+effectbuilderplugin35epfrpgsoxmax+effectbuilderplugin5esoxmax+effectbuildersoxmax+effectiveinitiativeryanhagelstrom+effectivenpcryanhagelstrom+encumbrancepenaltiesbmos+enhanceditemsllisandur+exhaustedryanhagelstrom+extendedautomationandoverlaysrhythmistmr900rrdarrenantahlliadonbmosdcrumbrabidpaladinsoxmaxcristmorhagelstromrogervincmattekurermilmineandkelrugem+extraplanarcontainersbmos+extrastattosavesbmosupdatedbydllewell+franklynotryanhagelstrom+hearthcreatedbysirmottemaintainedbyjustinfreitascoauthorsmeanduniqueandsaagaelcontributionsbytheawesomeunofficialdevelopersguild+highvarianceryanhagelstrom+hitmarginsbmos+inventoryidentifiedbmos+itemdurabilitybmos+lifeledgerrhagelstrom+livehitpointsbmosupdatedbydllewell+maladytrackerbmos+moontrackerdmfirmy+partyinventoryweightbmos+petsryanhagelstrom+pfrpg+pfrpg2+powerupryanhagelstrom+sanitytrackerbmos+sfrpg+sizemattersmeandunique+spellfailurebmos+spellformattingimprovementbmos+temporalfixationmeandunique+turboryanhagelstrom+upgradenpcactionsbmos+dnd2e+dnd35e+dnd4e+dnd5e+pfrpg+pfrpg2+sfrpg'
+std = 'lua51+fg+fgfunctions+advancedcritfumblebmos+advanceditemactionsrmilmineandbmos+arcanewardryanhagelstrom+attackonhiteffectssoxmax+bettercombateffectsryanhagelstromcontributionmeanduniquebmos+blinkfarratto+chataestheticsconfiguratordrowbe+clock24houralanrockid+clockadjusterpr6i6e6stbmospokeycameanduniquecorunkailandjustinfreitas+coinsweightbmos+combathighlighterogremandude+contaminatedryanhagelstrom+corerpg+customizeditemgeneratorfaelwenwithmodificationsbyrmilmineandbmos+dnd2e+dnd35e+dnd4e+dnd5e+drainandpermanentbonusesbmos+effectbuilderplugin35epfrpgsoxmax+effectbuilderplugin5esoxmax+effectbuildersoxmax+effectiveinitiativeryanhagelstrom+effectivenpcryanhagelstrom+encumbrancepenaltiesbmos+enhanceditemsllisandur+extendedautomationandoverlaysrhythmistmr900rrdarrenantahlliadonbmosdcrumbrabidpaladinsoxmaxcristmorhagelstromrogervincmattekurermilmineandkelrugem+extraplanarcontainersbmos+extrastattosavesbmosupdatedbydllewell+gobigorgognomefarratto+hearthcreatedbysirmottemaintainedbyjustinfreitascoauthorsmeanduniqueandsaagaelcontributionsbytheawesomeunofficialdevelopersguild+highvarianceryanhagelstrom+hitmarginsbmos+inventoryidentifiedbmos+itemdurabilitybmos+jackofallthingsmeandunique+lifeledgerrhagelstrom+livehitpointsbmosupdatedbydllewell+maladytrackerbmos+moontrackerdmfirmy+opticalreferendumanathemort+partyinventoryweightbmos+petsryanhagelstrom+pfrpg+pfrpg2+powerupryanhagelstrom+sanitytrackerbmos+sfrpg+spellfailurebmos+spellformattingimprovementbmos+stepcounterfarratto+turboryanhagelstrom+upgradenpcactionsbmos+walkthiswayfarratto+winnowingpursuitsanathemort+zuilinswhisperwindowsfguzuilin+dnd2e+dnd35e+dnd4e+dnd5e+pfrpg+pfrpg2+sfrpg'
 
 stds.advancedcritfumblebmos = {
 	globals = {
@@ -11980,6 +11980,15306 @@ stds.bettercombateffectsryanhagelstromcontributionmeanduniquebmos = {
 					other_fields = false,
 				},
 				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+	},
+}
+
+stds.blinkfarratto = {
+	globals = {
+		BlinkManager = {
+			read_only = false,
+			fields = {
+				cancelAllInstructionWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				cancelInstructionWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				changeTracker = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeInstructionWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				copyPortalData = {
+					read_only = false,
+					other_fields = false,
+				},
+				copyPortalTokens = {
+					read_only = false,
+					other_fields = false,
+				},
+				copyPortals = {
+					read_only = false,
+					other_fields = false,
+				},
+				createPictureItemSelective = {
+					read_only = false,
+					other_fields = false,
+				},
+				createPortal2 = {
+					read_only = false,
+					other_fields = false,
+				},
+				deletePortalToken = {
+					read_only = false,
+					other_fields = false,
+				},
+				dependantLoadWindowState = {
+					read_only = false,
+					other_fields = false,
+				},
+				dependantSaveWindowState = {
+					read_only = false,
+					other_fields = false,
+				},
+				fonDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				fonDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				fonDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				fonWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				fonWindowOpened = {
+					read_only = false,
+					other_fields = false,
+				},
+				getControllingClient = {
+					read_only = false,
+					other_fields = false,
+				},
+				getImgControl = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPortalFromToken = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRootCommander = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTokenFromPortal = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleCancelInstructionWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				handlePictureRequest = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleUpdateToken3D = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasExtension = {
+					read_only = false,
+					other_fields = false,
+				},
+				initPortals = {
+					read_only = false,
+					other_fields = false,
+				},
+				isTokenOnAnyPortal = {
+					read_only = false,
+					other_fields = false,
+				},
+				isTokenOnPortal = {
+					read_only = false,
+					other_fields = false,
+				},
+				linkitToken = {
+					read_only = false,
+					other_fields = false,
+				},
+				nearestInt = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDelete = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHostPortalDelete = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHostTeleport = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMessagePlayerMovingToken = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMessagePlayerPortalCheck = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMove = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTabletopInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTokenWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWindowOpenedPortalChecker = {
+					read_only = false,
+					other_fields = false,
+				},
+				openInstructionWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				origlLoadWindowState = {
+					read_only = false,
+					other_fields = false,
+				},
+				origlSaveWindowState = {
+					read_only = false,
+					other_fields = false,
+				},
+				origlnkToken = {
+					read_only = false,
+					other_fields = false,
+				},
+				partyTime = {
+					read_only = false,
+					other_fields = false,
+				},
+				playerMapFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				radialResolvePortalStack = {
+					read_only = false,
+					other_fields = false,
+				},
+				replacePortalToken = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendCancelInstructionWindowCmd = {
+					read_only = false,
+					other_fields = false,
+				},
+				teleportCombatant = {
+					read_only = false,
+					other_fields = false,
+				},
+				updatePortalList = {
+					read_only = false,
+					other_fields = false,
+				},
+				updatePortalToken = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		BlinkMsgManager = {
+			read_only = false,
+			fields = {
+				composeEndPoints = {
+					read_only = false,
+					other_fields = false,
+				},
+				displayTeleportPrompt = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMessageDisplayTeleportPrompt = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMessageTeleportPromptResult = {
+					read_only = false,
+					other_fields = false,
+				},
+				parseEndPoint = {
+					read_only = false,
+					other_fields = false,
+				},
+				parseEndPoints = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendTeleportPromptResult = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		affirm = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		button_activate = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		button_map_center = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		cancel = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		color_swatch = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		columnanchor = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		contentanchor = {
+			read_only = false,
+			fields = {
+			},
+		},
+		contentframe = {
+			read_only = false,
+			fields = {
+			},
+		},
+		custom_token = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				fixVis = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPrototype = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				populateFromImageNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				portalToken = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setPrototype = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				visToken = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		custom_token_iadd = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		custom_token_idelete = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisibility = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		custom_token_label = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		display_portal_prompt_check = {
+			read_only = false,
+			fields = {
+				adjustCounter = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				calcClickValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanupNumberVars = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateData = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateSlots = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		duration = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		duration_label = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		effect_preset_item_blink = {
+			read_only = false,
+			fields = {
+				getEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		exit_only_check = {
+			read_only = false,
+			fields = {
+				adjustCounter = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				calcClickValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanupNumberVars = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateData = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateSlots = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		exit_only_label = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		force_portal_prompt_check = {
+			read_only = false,
+			fields = {
+				adjustCounter = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				calcClickValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanupNumberVars = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateData = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateSlots = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		force_portal_prompt_label = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		forceportalprompt = {
+			read_only = false,
+			fields = {
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		header = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		header_portal_settings = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		idelete = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisibility = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		label_nonid_name = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		lights_list = {
+			read_only = false,
+			fields = {
+			},
+		},
+		line1 = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		line3 = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		link = {
+			read_only = false,
+			fields = {
+				activate = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTargetDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		map_link = {
+			read_only = false,
+			fields = {
+				activate = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTargetDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		map_name = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		name = {
+			read_only = false,
+			fields = {
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		no_button = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		nonid_name = {
+			read_only = false,
+			fields = {
+			},
+		},
+		party_portal_check = {
+			read_only = false,
+			fields = {
+				adjustCounter = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				calcClickValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanupNumberVars = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateData = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateSlots = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		party_portal_friendly_check = {
+			read_only = false,
+			fields = {
+				adjustCounter = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				calcClickValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanupNumberVars = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateData = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateSlots = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		party_portal_friendly_label = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		party_portal_label = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		party_portal_nohostile_check = {
+			read_only = false,
+			fields = {
+				adjustCounter = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				calcClickValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanupNumberVars = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateData = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateSlots = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		party_portal_nohostile_label = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_desc = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_header_blink = {
+			read_only = false,
+			fields = {
+				initRecordTypeControls = {
+					read_only = false,
+					other_fields = false,
+				},
+				onCustomTokenChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_link = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_link_entry = {
+			read_only = false,
+			fields = {
+				delete = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPortalNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_link_list = {
+			read_only = false,
+			fields = {
+				addPortalLink = {
+					read_only = false,
+					other_fields = false,
+				},
+				applyFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				applySort = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeAll = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindowWithClass = {
+					read_only = false,
+					other_fields = false,
+				},
+				deletePortalLink = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getNextWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPortalLink = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPrevWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowAt = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListRearranged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSortCompare = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				scrollToWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_list_label = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_list_scroll = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_main_blink = {
+			read_only = false,
+			fields = {
+				InvisDataAdded = {
+					read_only = false,
+					other_fields = false,
+				},
+				VisDataCleared = {
+					read_only = false,
+					other_fields = false,
+				},
+				isMapLinkValid = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onCustomTokenChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLabelClicked = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMapLinkChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_pictures_blink = {
+			read_only = false,
+			fields = {
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_prompt_label = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_record = {
+			read_only = false,
+			fields = {
+				onNameUpdated = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMapLink = {
+					read_only = false,
+					other_fields = false,
+				},
+				setPortalLinkName = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_select = {
+			read_only = false,
+			fields = {
+				adjustCounter = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUpdateHandler = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateSlots = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_sub_tokens_blink = {
+			read_only = false,
+			fields = {
+				onLockChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portal_tokenlight_main_blink = {
+			read_only = false,
+			fields = {
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		portalprompt = {
+			read_only = false,
+			fields = {
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		prompt = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		querymsginstruction = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		random_portal_check = {
+			read_only = false,
+			fields = {
+				adjustCounter = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				calcClickValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanupNumberVars = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateData = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateSlots = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		random_portal_label = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		rightanchor = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		sub_buttons = {
+			read_only = false,
+			fields = {
+			},
+		},
+		sub_picture = {
+			read_only = false,
+			fields = {
+			},
+		},
+		sub_tokens = {
+			read_only = false,
+			fields = {
+			},
+		},
+		tag = {
+			read_only = false,
+			fields = {
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		tag_label = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		teleport_entry = {
+			read_only = false,
+			fields = {
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEndPointSelected = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		teleport_list = {
+			read_only = false,
+			fields = {
+				applyFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				applySort = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeAll = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindowWithClass = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getNextWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPrevWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowAt = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListRearranged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSortCompare = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				scrollToWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		teleport_prompt = {
+			read_only = false,
+			fields = {
+				getValidLinks = {
+					read_only = false,
+					other_fields = false,
+				},
+				initDialog = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEndPointSelected = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTeleportButtonPressed = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEndPoint = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		teleport_scroll = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		title = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		token3Dflat = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getLockMode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPrototype = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				populateFromImageNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLockMode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setPrototype = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		token3Dflat_iadd = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		token3Dflat_idelete = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisibility = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		token3Dflat_label = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		visible_token_check = {
+			read_only = false,
+			fields = {
+				adjustCounter = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				calcClickValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanupNumberVars = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				typer = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateData = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateSlots = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		visible_token_label = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				nValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				typer = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		yes_button = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -32262,6 +47562,133 @@ stds.coinsweightbmos = {
 					other_fields = false,
 				},
 				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+	},
+}
+
+stds.combathighlighterogremandude = {
+	globals = {
+		UDGCoreRPGCombatHighlighterCombatManager = {
+			read_only = false,
+			fields = {
+				customTurnStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateCTDisplays = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		UDGCoreRPGCombatHighlighterCombatManagerHelper = {
+			read_only = false,
+			fields = {
+				getCombatEntryWindowFromNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCombatEntryWindowFromToken = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		UDGCoreRPGCombatHighlighterCommon = {
+			read_only = false,
+			fields = {
+				addHoverUnderlay = {
+					read_only = false,
+					other_fields = false,
+				},
+				onCtDelete = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeUnderlay = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		UDGCoreRPGCombatHighlighterConstants = {
+			read_only = false,
+			fields = {
+				TOKEN_UNDERLAY_HOVER = {
+					read_only = false,
+					other_fields = false,
+				},
+				TOKEN_UNDERLAY_NO_COMBAT_TRACKER_ENTRY = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		UDGCoreRPGCombatHighlighterHelper = {
+			read_only = false,
+			fields = {
+				debug = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				outputDBNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				verbose = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		UDGCoreRPGCombatHighlighterTokenManager = {
+			read_only = false,
+			fields = {
+				combatants = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDelete = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				originalOnHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				tokenUnderlayed = {
+					read_only = false,
+					other_fields = false,
+				},
+				winCtHighlight = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -949963,104 +965390,6 @@ stds.enhanceditemsllisandur = {
 	},
 }
 
-stds.exhaustedryanhagelstrom = {
-	globals = {
-		EffectsManagerExhausted = {
-			read_only = false,
-			fields = {
-				cleanExhaustionEffect = {
-					read_only = false,
-					other_fields = false,
-				},
-				customAddEffect = {
-					read_only = false,
-					other_fields = false,
-				},
-				customApplyDamage = {
-					read_only = false,
-					other_fields = false,
-				},
-				customCheckModRoll = {
-					read_only = false,
-					other_fields = false,
-				},
-				customGetEffectsBonus = {
-					read_only = false,
-					other_fields = false,
-				},
-				customModAttack = {
-					read_only = false,
-					other_fields = false,
-				},
-				customModSave = {
-					read_only = false,
-					other_fields = false,
-				},
-				customOnCastSave = {
-					read_only = false,
-					other_fields = false,
-				},
-				customOutputResult = {
-					read_only = false,
-					other_fields = false,
-				},
-				customParseEffect = {
-					read_only = false,
-					other_fields = false,
-				},
-				customPerformAction = {
-					read_only = false,
-					other_fields = false,
-				},
-				customReduceExhaustion = {
-					read_only = false,
-					other_fields = false,
-				},
-				customRest = {
-					read_only = false,
-					other_fields = false,
-				},
-				is2024 = {
-					read_only = false,
-					other_fields = false,
-				},
-				newDND = {
-					read_only = false,
-					other_fields = false,
-				},
-				newDNDModExhaustion = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				onTabletopInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				sumExhaustion = {
-					read_only = false,
-					other_fields = false,
-				},
-				tireless = {
-					read_only = false,
-					other_fields = false,
-				},
-				updateEffect = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-	},
-}
-
 stds.extendedautomationandoverlaysrhythmistmr900rrdarrenantahlliadonbmosdcrumbrabidpaladinsoxmaxcristmorhagelstromrogervincmattekurermilmineandkelrugem = {
 	globals = {
 		ActionAttack = {
@@ -982101,20 +997430,88 @@ stds.extrastattosavesbmosupdatedbydllewell = {
 	},
 }
 
-stds.franklynotryanhagelstrom = {
+stds.gobigorgognomefarratto = {
 	globals = {
-		FranklyNot = {
+		ActorCommonManagerSM = {
 			read_only = false,
 			fields = {
-				customAddChatMessage = {
+				CUSTOM_SIZE_KEY = {
 					read_only = false,
 					other_fields = false,
 				},
-				customDeliverChatMessage = {
+				GBOGG_PATH = {
 					read_only = false,
 					other_fields = false,
 				},
-				onClose = {
+				SIZE_PATH = {
+					read_only = false,
+					other_fields = false,
+				},
+				applyCustomSizes = {
+					read_only = false,
+					other_fields = false,
+				},
+				fgetNPCSpaceReach = {
+					read_only = false,
+					other_fields = false,
+				},
+				fgetSpaceReachFromActorSize4E = {
+					read_only = false,
+					other_fields = false,
+				},
+				fgetSpaceReachFromActorSize5E = {
+					read_only = false,
+					other_fields = false,
+				},
+				fgetSpaceReachFromActorSizeD20 = {
+					read_only = false,
+					other_fields = false,
+				},
+				getNPCSpaceReachADNDSM = {
+					read_only = false,
+					other_fields = false,
+				},
+				getNPCSpaceReachPFRPG2SM = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRSSizeType = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSpaceReachFromActorSize4ESDM = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSpaceReachFromActorSize5ESDM = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSpaceReachFromActorSizeCustom = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSpaceReachFromActorSizeD20SDM = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleSizeTypeChange = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleSlashAdd = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleSlashList = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleSlashRemove = {
+					read_only = false,
+					other_fields = false,
+				},
+				isSize = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -982122,1610 +997519,27 @@ stds.franklynotryanhagelstrom = {
 					read_only = false,
 					other_fields = false,
 				},
-				replaceEffectShortNameinMessage = {
+				printSlashSyntax = {
 					read_only = false,
 					other_fields = false,
 				},
-			},
-		},
-		label = {
-			read_only = false,
-			fields = {
-				getDatabaseNode = {
+				removeCustomSize = {
 					read_only = false,
 					other_fields = false,
 				},
-				isFranklyNot = {
+				sRSSizeType = {
 					read_only = false,
 					other_fields = false,
 				},
-				isLong = {
+				spairs = {
 					read_only = false,
 					other_fields = false,
 				},
-				makeDefault = {
+				storeNewSize = {
 					read_only = false,
 					other_fields = false,
 				},
-				makeLong = {
-					read_only = false,
-					other_fields = false,
-				},
-				makeShort = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDragStart = {
-					read_only = false,
-					other_fields = false,
-				},
-				onGainFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				onLoseFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				onShowLongOptionChange = {
-					read_only = false,
-					other_fields = false,
-				},
-				onValueChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		shortlabel = {
-			read_only = false,
-			fields = {
-				bringToFront = {
-					read_only = false,
-					other_fields = false,
-				},
-				destroy = {
-					read_only = false,
-					other_fields = false,
-				},
-				getCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
-				getFont = {
-					read_only = false,
-					other_fields = false,
-				},
-				getName = {
-					read_only = false,
-					other_fields = false,
-				},
-				getPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getScrollState = {
-					read_only = false,
-					other_fields = false,
-				},
-				getSelectionPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getSize = {
-					read_only = false,
-					other_fields = false,
-				},
-				getTabTarget = {
-					read_only = false,
-					other_fields = false,
-				},
-				getValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				hasFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEmpty = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				isReadOnly = {
-					read_only = false,
-					other_fields = false,
-				},
-				isVisible = {
-					read_only = false,
-					other_fields = false,
-				},
-				onChar = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClickDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClickRelease = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteUp = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDoubleClick = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDrag = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDragEnd = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDragStart = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDrop = {
-					read_only = false,
-					other_fields = false,
-				},
-				onEnter = {
-					read_only = false,
-					other_fields = false,
-				},
-				onFirstLayout = {
-					read_only = false,
-					other_fields = false,
-				},
-				onGainFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				onHover = {
-					read_only = false,
-					other_fields = false,
-				},
-				onHoverUpdate = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				onLoseFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				onMenuSelection = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateLeft = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateRight = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateUp = {
-					read_only = false,
-					other_fields = false,
-				},
-				onScroll = {
-					read_only = false,
-					other_fields = false,
-				},
-				onTab = {
-					read_only = false,
-					other_fields = false,
-				},
-				onValueChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onVisibilityChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onWheel = {
-					read_only = false,
-					other_fields = false,
-				},
-				onZoom = {
-					read_only = false,
-					other_fields = false,
-				},
-				registerMenuItem = {
-					read_only = false,
-					other_fields = false,
-				},
-				resetAnchor = {
-					read_only = false,
-					other_fields = false,
-				},
-				resetMenuItems = {
-					read_only = false,
-					other_fields = false,
-				},
-				sendToBack = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchoredHeight = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchoredWidth = {
-					read_only = false,
-					other_fields = false,
-				},
-				setBackColor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setColor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
-				setEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFont = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFrame = {
-					read_only = false,
-					other_fields = false,
-				},
-				setHoverCursor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setLine = {
-					read_only = false,
-					other_fields = false,
-				},
-				setReadOnly = {
-					read_only = false,
-					other_fields = false,
-				},
-				setScrollPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setSelectionPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setStateFrame = {
-					read_only = false,
-					other_fields = false,
-				},
-				setStaticBounds = {
-					read_only = false,
-					other_fields = false,
-				},
-				setTabTarget = {
-					read_only = false,
-					other_fields = false,
-				},
-				setTooltipText = {
-					read_only = false,
-					other_fields = false,
-				},
-				setUnderline = {
-					read_only = false,
-					other_fields = false,
-				},
-				setValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				setVisible = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		shortsource = {
-			read_only = false,
-			fields = {
-				bringToFront = {
-					read_only = false,
-					other_fields = false,
-				},
-				destroy = {
-					read_only = false,
-					other_fields = false,
-				},
-				getCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
-				getFont = {
-					read_only = false,
-					other_fields = false,
-				},
-				getName = {
-					read_only = false,
-					other_fields = false,
-				},
-				getPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getScrollState = {
-					read_only = false,
-					other_fields = false,
-				},
-				getSelectionPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getSize = {
-					read_only = false,
-					other_fields = false,
-				},
-				getTabTarget = {
-					read_only = false,
-					other_fields = false,
-				},
-				getValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				hasFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEmpty = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				isReadOnly = {
-					read_only = false,
-					other_fields = false,
-				},
-				isVisible = {
-					read_only = false,
-					other_fields = false,
-				},
-				onChar = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClickDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClickRelease = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteUp = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDoubleClick = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDrag = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDragEnd = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDragStart = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDrop = {
-					read_only = false,
-					other_fields = false,
-				},
-				onEnter = {
-					read_only = false,
-					other_fields = false,
-				},
-				onFirstLayout = {
-					read_only = false,
-					other_fields = false,
-				},
-				onGainFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				onHover = {
-					read_only = false,
-					other_fields = false,
-				},
-				onHoverUpdate = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				onLoseFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				onMenuSelection = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateLeft = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateRight = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateUp = {
-					read_only = false,
-					other_fields = false,
-				},
-				onScroll = {
-					read_only = false,
-					other_fields = false,
-				},
-				onTab = {
-					read_only = false,
-					other_fields = false,
-				},
-				onValueChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onVisibilityChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onWheel = {
-					read_only = false,
-					other_fields = false,
-				},
-				onZoom = {
-					read_only = false,
-					other_fields = false,
-				},
-				registerMenuItem = {
-					read_only = false,
-					other_fields = false,
-				},
-				resetAnchor = {
-					read_only = false,
-					other_fields = false,
-				},
-				resetMenuItems = {
-					read_only = false,
-					other_fields = false,
-				},
-				sendToBack = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchoredHeight = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchoredWidth = {
-					read_only = false,
-					other_fields = false,
-				},
-				setBackColor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setColor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
-				setEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFont = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFrame = {
-					read_only = false,
-					other_fields = false,
-				},
-				setHoverCursor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setLine = {
-					read_only = false,
-					other_fields = false,
-				},
-				setReadOnly = {
-					read_only = false,
-					other_fields = false,
-				},
-				setScrollPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setSelectionPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setSource = {
-					read_only = false,
-					other_fields = false,
-				},
-				setStateFrame = {
-					read_only = false,
-					other_fields = false,
-				},
-				setStaticBounds = {
-					read_only = false,
-					other_fields = false,
-				},
-				setTabTarget = {
-					read_only = false,
-					other_fields = false,
-				},
-				setTooltipText = {
-					read_only = false,
-					other_fields = false,
-				},
-				setUnderline = {
-					read_only = false,
-					other_fields = false,
-				},
-				setValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				setVisible = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		shorttarget_summary = {
-			read_only = false,
-			fields = {
-				bringToFront = {
-					read_only = false,
-					other_fields = false,
-				},
-				destroy = {
-					read_only = false,
-					other_fields = false,
-				},
-				getCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
-				getFont = {
-					read_only = false,
-					other_fields = false,
-				},
-				getName = {
-					read_only = false,
-					other_fields = false,
-				},
-				getPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getScrollState = {
-					read_only = false,
-					other_fields = false,
-				},
-				getSelectionPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getSize = {
-					read_only = false,
-					other_fields = false,
-				},
-				getTabTarget = {
-					read_only = false,
-					other_fields = false,
-				},
-				getValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				hasFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEmpty = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				isReadOnly = {
-					read_only = false,
-					other_fields = false,
-				},
-				isVisible = {
-					read_only = false,
-					other_fields = false,
-				},
-				onChar = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClickDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClickRelease = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteUp = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDoubleClick = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDrag = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDragEnd = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDragStart = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDrop = {
-					read_only = false,
-					other_fields = false,
-				},
-				onEnter = {
-					read_only = false,
-					other_fields = false,
-				},
-				onFirstLayout = {
-					read_only = false,
-					other_fields = false,
-				},
-				onGainFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				onHover = {
-					read_only = false,
-					other_fields = false,
-				},
-				onHoverUpdate = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				onLoseFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				onMenuSelection = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateLeft = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateRight = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateUp = {
-					read_only = false,
-					other_fields = false,
-				},
-				onScroll = {
-					read_only = false,
-					other_fields = false,
-				},
-				onTab = {
-					read_only = false,
-					other_fields = false,
-				},
-				onTargetsChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onToggle = {
-					read_only = false,
-					other_fields = false,
-				},
-				onValueChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onVisibilityChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onWheel = {
-					read_only = false,
-					other_fields = false,
-				},
-				onZoom = {
-					read_only = false,
-					other_fields = false,
-				},
-				registerMenuItem = {
-					read_only = false,
-					other_fields = false,
-				},
-				resetAnchor = {
-					read_only = false,
-					other_fields = false,
-				},
-				resetMenuItems = {
-					read_only = false,
-					other_fields = false,
-				},
-				sendToBack = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchoredHeight = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchoredWidth = {
-					read_only = false,
-					other_fields = false,
-				},
-				setBackColor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setColor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
-				setEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFont = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFrame = {
-					read_only = false,
-					other_fields = false,
-				},
-				setHoverCursor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setLine = {
-					read_only = false,
-					other_fields = false,
-				},
-				setReadOnly = {
-					read_only = false,
-					other_fields = false,
-				},
-				setScrollPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setSelectionPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setStateFrame = {
-					read_only = false,
-					other_fields = false,
-				},
-				setStaticBounds = {
-					read_only = false,
-					other_fields = false,
-				},
-				setTabTarget = {
-					read_only = false,
-					other_fields = false,
-				},
-				setTooltipText = {
-					read_only = false,
-					other_fields = false,
-				},
-				setUnderline = {
-					read_only = false,
-					other_fields = false,
-				},
-				setValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				setVisible = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		source_name = {
-			read_only = false,
-			fields = {
-				getDatabaseNode = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				onValueChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		summary_effects = {
-			read_only = false,
-			fields = {
-				actionEffect = {
-					read_only = false,
-					other_fields = false,
-				},
-				bParsed = {
-					read_only = false,
-					other_fields = false,
-				},
-				bringToFront = {
-					read_only = false,
-					other_fields = false,
-				},
-				destroy = {
-					read_only = false,
-					other_fields = false,
-				},
-				getCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getEffectsString = {
-					read_only = false,
-					other_fields = false,
-				},
-				getEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
-				getFont = {
-					read_only = false,
-					other_fields = false,
-				},
-				getName = {
-					read_only = false,
-					other_fields = false,
-				},
-				getPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getScrollState = {
-					read_only = false,
-					other_fields = false,
-				},
-				getSelectionPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getSize = {
-					read_only = false,
-					other_fields = false,
-				},
-				getTabTarget = {
-					read_only = false,
-					other_fields = false,
-				},
-				getValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				hasFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEmpty = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				isReadOnly = {
-					read_only = false,
-					other_fields = false,
-				},
-				isVisible = {
-					read_only = false,
-					other_fields = false,
-				},
-				onChar = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClickDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClickRelease = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteUp = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDoubleClick = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDrag = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDragEnd = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDragStart = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDrop = {
-					read_only = false,
-					other_fields = false,
-				},
-				onEffectsChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onEnter = {
-					read_only = false,
-					other_fields = false,
-				},
-				onFirstLayout = {
-					read_only = false,
-					other_fields = false,
-				},
-				onGainFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				onHover = {
-					read_only = false,
-					other_fields = false,
-				},
-				onHoverUpdate = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				onLoseFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				onMenuSelection = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateLeft = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateRight = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateUp = {
-					read_only = false,
-					other_fields = false,
-				},
-				onScroll = {
-					read_only = false,
-					other_fields = false,
-				},
-				onTab = {
-					read_only = false,
-					other_fields = false,
-				},
-				onToggle = {
-					read_only = false,
-					other_fields = false,
-				},
-				onValueChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onVisibilityChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onWheel = {
-					read_only = false,
-					other_fields = false,
-				},
-				onZoom = {
-					read_only = false,
-					other_fields = false,
-				},
-				parseComponents = {
-					read_only = false,
-					other_fields = false,
-				},
-				registerMenuItem = {
-					read_only = false,
-					other_fields = false,
-				},
-				resetAnchor = {
-					read_only = false,
-					other_fields = false,
-				},
-				resetMenuItems = {
-					read_only = false,
-					other_fields = false,
-				},
-				sendToBack = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchoredHeight = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchoredWidth = {
-					read_only = false,
-					other_fields = false,
-				},
-				setBackColor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setColor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
-				setEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFont = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFrame = {
-					read_only = false,
-					other_fields = false,
-				},
-				setHoverCursor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setLine = {
-					read_only = false,
-					other_fields = false,
-				},
-				setReadOnly = {
-					read_only = false,
-					other_fields = false,
-				},
-				setScrollPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setSelectionPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setStateFrame = {
-					read_only = false,
-					other_fields = false,
-				},
-				setStaticBounds = {
-					read_only = false,
-					other_fields = false,
-				},
-				setTabTarget = {
-					read_only = false,
-					other_fields = false,
-				},
-				setTooltipText = {
-					read_only = false,
-					other_fields = false,
-				},
-				setUnderline = {
-					read_only = false,
-					other_fields = false,
-				},
-				setValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				setVisible = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		target_summary = {
-			read_only = false,
-			fields = {
-				bringToFront = {
-					read_only = false,
-					other_fields = false,
-				},
-				destroy = {
-					read_only = false,
-					other_fields = false,
-				},
-				getCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
-				getFont = {
-					read_only = false,
-					other_fields = false,
-				},
-				getName = {
-					read_only = false,
-					other_fields = false,
-				},
-				getPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getScrollState = {
-					read_only = false,
-					other_fields = false,
-				},
-				getSelectionPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getSize = {
-					read_only = false,
-					other_fields = false,
-				},
-				getTabTarget = {
-					read_only = false,
-					other_fields = false,
-				},
-				getValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				hasFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEmpty = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				isReadOnly = {
-					read_only = false,
-					other_fields = false,
-				},
-				isVisible = {
-					read_only = false,
-					other_fields = false,
-				},
-				onChar = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClickDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClickRelease = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteUp = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDoubleClick = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDrag = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDragEnd = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDragStart = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDrop = {
-					read_only = false,
-					other_fields = false,
-				},
-				onEnter = {
-					read_only = false,
-					other_fields = false,
-				},
-				onFirstLayout = {
-					read_only = false,
-					other_fields = false,
-				},
-				onGainFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				onHover = {
-					read_only = false,
-					other_fields = false,
-				},
-				onHoverUpdate = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				onLoseFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				onMenuSelection = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateLeft = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateRight = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateUp = {
-					read_only = false,
-					other_fields = false,
-				},
-				onScroll = {
-					read_only = false,
-					other_fields = false,
-				},
-				onTab = {
-					read_only = false,
-					other_fields = false,
-				},
-				onTargetsChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onToggle = {
-					read_only = false,
-					other_fields = false,
-				},
-				onValueChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onVisibilityChanged = {
-					read_only = false,
-					other_fields = false,
-				},
-				onWheel = {
-					read_only = false,
-					other_fields = false,
-				},
-				onZoom = {
-					read_only = false,
-					other_fields = false,
-				},
-				registerMenuItem = {
-					read_only = false,
-					other_fields = false,
-				},
-				resetAnchor = {
-					read_only = false,
-					other_fields = false,
-				},
-				resetMenuItems = {
-					read_only = false,
-					other_fields = false,
-				},
-				sendToBack = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchoredHeight = {
-					read_only = false,
-					other_fields = false,
-				},
-				setAnchoredWidth = {
-					read_only = false,
-					other_fields = false,
-				},
-				setBackColor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setColor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
-				setEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFont = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFrame = {
-					read_only = false,
-					other_fields = false,
-				},
-				setHoverCursor = {
-					read_only = false,
-					other_fields = false,
-				},
-				setLine = {
-					read_only = false,
-					other_fields = false,
-				},
-				setReadOnly = {
-					read_only = false,
-					other_fields = false,
-				},
-				setScrollPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setSelectionPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setStateFrame = {
-					read_only = false,
-					other_fields = false,
-				},
-				setStaticBounds = {
-					read_only = false,
-					other_fields = false,
-				},
-				setTabTarget = {
-					read_only = false,
-					other_fields = false,
-				},
-				setTooltipText = {
-					read_only = false,
-					other_fields = false,
-				},
-				setUnderline = {
-					read_only = false,
-					other_fields = false,
-				},
-				setValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				setVisible = {
+				storeRulesetSizes = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1009904,6 +1023718,20690 @@ stds.itemdurabilitybmos = {
 		thickness_label = {
 			read_only = false,
 			fields = {
+			},
+		},
+	},
+}
+
+stds.jackofallthingsmeandunique = {
+	globals = {
+		ActorManagerKNK = {
+			read_only = false,
+			fields = {
+				getActorRecordTypeFromPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		DataOptionsKNK = {
+			read_only = false,
+			fields = {
+				OOB_MSGTYPE_CLOSETRGTWNDW = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_TRGTWNDW = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkOpenTargetWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeAllTargetWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeTargetWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getControllingClient = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRootCommander = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleCloseTargetWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleTargetWindowOpen = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasExtension = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				openTargetWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerOptions = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendCloseTargetWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendOpenTargetWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		ForgeManagerItemKNK = {
+			read_only = false,
+			fields = {
+				addActionData = {
+					read_only = false,
+					other_fields = false,
+				},
+				addMagicItemToCampaign = {
+					read_only = false,
+					other_fields = false,
+				},
+				forgeMagicItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				onAdded = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		ItemManagerKNK = {
+			read_only = false,
+			fields = {
+				nodeBelongsToItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		ItemPowerManager = {
+			read_only = false,
+			fields = {
+				DAWN_TIME_OF_DAY = {
+					read_only = false,
+					other_fields = false,
+				},
+				DUSK_TIME_OF_DAY = {
+					read_only = false,
+					other_fields = false,
+				},
+				FULL_RECHARGE_DAY_THRESHOLD = {
+					read_only = false,
+					other_fields = false,
+				},
+				MIDNIGHT_TIME_OF_DAY = {
+					read_only = false,
+					other_fields = false,
+				},
+				NOON_TIME_OF_DAY = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_CREATE_ITEM_GROUP = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_RECHARGE_ITEM = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_ROLL_DISCHARGED_ITEM = {
+					read_only = false,
+					other_fields = false,
+				},
+				RECHARGE_FULL = {
+					read_only = false,
+					other_fields = false,
+				},
+				RECHARGE_NONE = {
+					read_only = false,
+					other_fields = false,
+				},
+				RECHARGE_NORMAL = {
+					read_only = false,
+					other_fields = false,
+				},
+				addChargeResourceChangedHandler = {
+					read_only = false,
+					other_fields = false,
+				},
+				addEquippedSpellPC = {
+					read_only = false,
+					other_fields = false,
+				},
+				beginCreatingItemGroup = {
+					read_only = false,
+					other_fields = false,
+				},
+				beginRecharging = {
+					read_only = false,
+					other_fields = false,
+				},
+				beginRollDischargedItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				calculateDailyRecharge = {
+					read_only = false,
+					other_fields = false,
+				},
+				countCharges = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroyDischargedItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				distributeCharges = {
+					read_only = false,
+					other_fields = false,
+				},
+				getActorResourceItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				getAvailableChargeResource = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCurrentChargeResource = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemGroupName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemResourceChargeSetters = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemSourceType = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRechargeAmount = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleItemChargesUsed = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleItemGroupCreation = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleItemRecharge = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleRollDischargedItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				isChargeResource = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDischargeRoll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onRechargeRoll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTimeChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				rechargeDischargedItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				rechargeItemPowers = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeChargeResourceChangedHandler = {
+					read_only = false,
+					other_fields = false,
+				},
+				rollRecharge = {
+					read_only = false,
+					other_fields = false,
+				},
+				shouldRollRecharge = {
+					read_only = false,
+					other_fields = false,
+				},
+				shouldShowItemPowers = {
+					read_only = false,
+					other_fields = false,
+				},
+				showCarriedOrEquipped = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateDischargeCount = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		PowerManagerKNK = {
+			read_only = false,
+			fields = {
+				addPower = {
+					read_only = false,
+					other_fields = false,
+				},
+				adjustActionOrder = {
+					read_only = false,
+					other_fields = false,
+				},
+				fillActionOrderGap = {
+					read_only = false,
+					other_fields = false,
+				},
+				fusePower = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPowerActorNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetIntriguePowers = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetPowers = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		WindowManagerKNK = {
+			read_only = false,
+			fields = {
+			},
+		},
+		actions = {
+			read_only = false,
+			fields = {
+				applyFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				applySort = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeAll = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindowWithClass = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getNextWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPrevWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowAt = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListRearranged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSortCompare = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				scrollToWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setNewOrder = {
+					read_only = false,
+					other_fields = false,
+				},
+				setOrder = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		actionsmini = {
+			read_only = false,
+			fields = {
+				applyFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				applySort = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeAll = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindowWithClass = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getNextWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPrevWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowAt = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListRearranged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSortCompare = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				scrollToWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		actionstitle = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				widget = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		activatedetail = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		anchor_section = {
+			read_only = false,
+			fields = {
+			},
+		},
+		button_abjuration = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				defaultButton = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				optionChange = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerCallbacks = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCastToolTip = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				unRegisterCallbacks = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		button_nextactor = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		char_item_group = {
+			read_only = false,
+			fields = {
+			},
+		},
+		chargeperiod = {
+			read_only = false,
+			fields = {
+				addItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				clear = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleLabel = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemDataByValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				getStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValueCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValuesData = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize2 = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				loadSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSourceUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDefaultIndexInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performOptionDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUICleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUIInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				replaceItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				resolveOptionItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				saveSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourceField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		charges = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		chargesLabel = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		chargestitle = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				widget = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		chargesusedlabel = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		collapse_all = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		columnanchor = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		contentanchor = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		contentframe = {
+			read_only = false,
+			fields = {
+			},
+		},
+		count = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		counter = {
+			read_only = false,
+			fields = {
+				adjustCounter = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				calcClickValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				calculateTotal = {
+					read_only = false,
+					other_fields = false,
+				},
+				calculateUsed = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanupNumberVars = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getChargesUsed = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSlotIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTotalCharges = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChargesChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCurrentValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberLocal = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVarNumberPath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateData = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateSlots = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		ct_entry = {
+			read_only = false,
+			fields = {
+				getSectionToggle = {
+					read_only = false,
+					other_fields = false,
+				},
+				onActiveChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSectionChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		destroyon = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		destroyonlabel = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		dischargeaction = {
+			read_only = false,
+			fields = {
+				addItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				clear = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleLabel = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemDataByValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				getStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValueCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValuesData = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize2 = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				loadSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSourceUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDefaultIndexInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performOptionDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUICleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUIInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				replaceItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				resolveOptionItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				saveSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourceField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		dischargedice = {
+			read_only = false,
+			fields = {
+				addDie = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDice = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				reset = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDice = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		dischargelabel = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		dischargerechargebonus = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		dischargerechargedice = {
+			read_only = false,
+			fields = {
+				addDie = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDice = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				reset = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDice = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		displaygroup = {
+			read_only = false,
+			fields = {
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		expand_all = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		frame_section = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		generic_actions = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				widget = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		group = {
+			read_only = false,
+			fields = {
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		grouplabel = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		header = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		icon_section = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		idelete = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getLockMode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEditModeChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLockMode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisibility = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		inv_powers = {
+			read_only = false,
+			fields = {
+			},
+		},
+		item = {
+			read_only = false,
+			fields = {
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onIdentifiedChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		item_actions = {
+			read_only = false,
+			fields = {
+			},
+		},
+		item_actions_top = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		item_charges = {
+			read_only = false,
+			fields = {
+			},
+		},
+		item_general = {
+			read_only = false,
+			fields = {
+			},
+		},
+		item_power = {
+			read_only = false,
+			fields = {
+			},
+		},
+		item_power_header = {
+			read_only = false,
+			fields = {
+				focus = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		itemgroup = {
+			read_only = false,
+			fields = {
+			},
+		},
+		items = {
+			read_only = false,
+			fields = {
+				applyFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				applySort = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeAll = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindowWithClass = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getNextWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPrevWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowAt = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListRearranged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSortCompare = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				scrollToWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		itemtemplate = {
+			read_only = false,
+			fields = {
+				onStateChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		label_displaygroup = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		label_divider = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		label_plus = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		label_plus2 = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		label_powergroup = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		leftanchor = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		list = {
+			read_only = false,
+			fields = {
+				applyFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				applySort = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeAll = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindowWithClass = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getNextWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPrevWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowAt = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListRearranged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSortCompare = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				scrollToWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		metadata = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		miscellaneous = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		miscstitle = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				widget = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		modelabel = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		name = {
+			read_only = false,
+			fields = {
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		nameandactions = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		noderef = {
+			read_only = false,
+			fields = {
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		npc = {
+			read_only = false,
+			fields = {
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		npc_inventory_powers = {
+			read_only = false,
+			fields = {
+			},
+		},
+		npc_item_power = {
+			read_only = false,
+			fields = {
+			},
+		},
+		power_action = {
+			read_only = false,
+			fields = {
+			},
+		},
+		power_action_cast = {
+			read_only = false,
+			fields = {
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		power_action_damage = {
+			read_only = false,
+			fields = {
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		power_action_effect = {
+			read_only = false,
+			fields = {
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		power_action_heal = {
+			read_only = false,
+			fields = {
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		power_action_resource = {
+			read_only = false,
+			fields = {
+				update = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		power_actions = {
+			read_only = false,
+			fields = {
+			},
+		},
+		powergroup = {
+			read_only = false,
+			fields = {
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		powerlist = {
+			read_only = false,
+			fields = {
+				applyFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				applySort = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeAll = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindowWithClass = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getNextWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPrevWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowAt = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListRearranged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSortCompare = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				scrollToWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		powerlist_iadd = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getLockMode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLockMode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		powerlist_iedit = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getLockMode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLockMode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisibility = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		powers = {
+			read_only = false,
+			fields = {
+				applyFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				applySort = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeAll = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindowWithClass = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getNextWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPrevWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowAt = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListRearranged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSortCompare = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				scrollToWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		powerstitle = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				widget = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		prepared = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		rechargebonus = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		rechargedice = {
+			read_only = false,
+			fields = {
+				addDie = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDice = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				reset = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDice = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		rechargelabel = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		rechargemode = {
+			read_only = false,
+			fields = {
+				addItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				clear = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleLabel = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemDataByValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				getStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValueCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValuesData = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize2 = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				loadSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSourceUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDefaultIndexInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performOptionDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUICleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUIInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				replaceItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				resolveOptionItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				saveSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourceField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		rechargeon = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDescriptionText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMaxValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMinValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		rechargeonlabel = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		rechargeperiod = {
+			read_only = false,
+			fields = {
+				addItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				clear = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleLabel = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemDataByValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				getStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValueCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValuesData = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize2 = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				loadSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSourceUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDefaultIndexInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performOptionDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUICleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUIInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				replaceItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				resolveOptionItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				saveSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourceField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		rechargesingle = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		rechargetime = {
+			read_only = false,
+			fields = {
+				addItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				clear = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleLabel = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemDataByValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				getStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValueCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValuesData = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize2 = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				loadSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSourceUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDefaultIndexInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performOptionDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUICleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUIInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				replaceItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				resolveOptionItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				saveSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourceField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		rightanchor = {
+			read_only = false,
+			fields = {
+			},
+		},
+		rolllabel = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		shortcut = {
+			read_only = false,
+			fields = {
+				activate = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTargetDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		singlelabel = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		slotstitle = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				widget = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		sub_buttons = {
+			read_only = false,
+			fields = {
+			},
+		},
+		sub_content = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		targeting_add_button = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		targeting_clear_button = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		targets = {
+			read_only = false,
+			fields = {
+				applyFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				applySort = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeAll = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				createWindowWithClass = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getNextWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPrevWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowAt = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindowCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFilter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onListRearranged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSortCompare = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				scrollToWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColumnWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		title = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		token = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPrototype = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				populateFromImageNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setPrototype = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		topanchor = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		tw_target = {
+			read_only = false,
+			fields = {
+			},
+		},
+		useslabel = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		usesperiod = {
+			read_only = false,
+			fields = {
+				addItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				clear = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleLabel = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemDataByValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				getStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValueCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValuesData = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize2 = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				loadSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSourceUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDefaultIndexInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performOptionDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUICleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUIInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				replaceItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				resolveOptionItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				saveSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourceField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		value = {
+			read_only = false,
+			fields = {
+			},
+		},
+		warningmsg = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		windowmenubar = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		windowmenubar_basic = {
+			read_only = false,
+			fields = {
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		windowmenubar_utilitybox = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
 			},
 		},
 	},
@@ -1042357,6 +1076855,11 @@ stds.moontrackerdmfirmy = {
 				},
 			},
 		},
+	},
+}
+
+stds.opticalreferendumanathemort = {
+	globals = {
 	},
 }
 
@@ -1667377,20 +1701880,41 @@ stds.sfrpg = {
 	},
 }
 
-stds.sizemattersmeandunique = {
+stds.spellfailurebmos = {
 	globals = {
-		ActorCommonManagerSM = {
+		SpellFailClasses = {
 			read_only = false,
 			fields = {
-				getCreatureSizeDnD3 = {
+				onInit = {
 					read_only = false,
 					other_fields = false,
 				},
-				getCreatureSizeDnD5 = {
+				tArcaneClass_HeavyArmor = {
+					read_only = false,
+					other_fields = true,
+				},
+				tArcaneClass_LtArmor = {
+					read_only = false,
+					other_fields = true,
+				},
+				tArcaneClass_MedArmor = {
+					read_only = false,
+					other_fields = true,
+				},
+				tArcaneClass_Shield = {
+					read_only = false,
+					other_fields = true,
+				},
+			},
+		},
+		SpellFailure = {
+			read_only = false,
+			fields = {
+				arcaneSpellFailure = {
 					read_only = false,
 					other_fields = false,
 				},
-				getSpaceReach = {
+				onClose = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1667400,10 +1701924,15 @@ stds.sizemattersmeandunique = {
 				},
 			},
 		},
-		EncumbranceManagerSM = {
+	},
+}
+
+stds.spellformattingimprovementbmos = {
+	globals = {
+		SpellFormatting = {
 			read_only = false,
 			fields = {
-				getEncumbranceMult = {
+				onClose = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1667411,92 +1701940,455 @@ stds.sizemattersmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				onSizeChanged = {
+			},
+		},
+		description = {
+			read_only = false,
+			fields = {
+			},
+		},
+		description_full = {
+			read_only = false,
+			fields = {
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
 					read_only = false,
 					other_fields = false,
 				},
 			},
 		},
-		SizeManager = {
+	},
+}
+
+stds.stepcounterfarratto = {
+	globals = {
+		StepManager = {
 			read_only = false,
 			fields = {
-				addReachChangedHandler = {
+				OOB_MSGTYPE_ADDTILE = {
 					read_only = false,
 					other_fields = false,
 				},
-				addSizeChangedHandler = {
+				OOB_MSGTYPE_CLEAR_PROP_WID_TABLES = {
 					read_only = false,
 					other_fields = false,
 				},
-				addSpaceChangedHandler = {
+				OOB_MSGTYPE_CONSUMEMOVE = {
 					read_only = false,
 					other_fields = false,
 				},
-				calculateReach = {
+				OOB_MSGTYPE_DRAG_MOVE = {
 					read_only = false,
 					other_fields = false,
 				},
-				calculateSize = {
+				OOB_MSGTYPE_KEYED_PREF_REGISTRATION = {
 					read_only = false,
 					other_fields = false,
 				},
-				calculateSpace = {
+				OOB_MSGTYPE_NOTIFY_MANUAL_DIFFICULT = {
 					read_only = false,
 					other_fields = false,
 				},
-				getDBValue = {
+				OOB_MSGTYPE_PREP_ACTOR = {
 					read_only = false,
 					other_fields = false,
 				},
-				getDefaultSize = {
+				OOB_MSGTYPE_PROCESS_TRAVELED = {
 					read_only = false,
 					other_fields = false,
 				},
-				getSizeName = {
+				OOB_MSGTYPE_PROPAGATE_WIDGET_TEXT = {
 					read_only = false,
 					other_fields = false,
 				},
-				getSizeTable = {
+				OOB_MSGTYPE_REQUEST_MOVE_APPROVAL = {
 					read_only = false,
 					other_fields = false,
 				},
-				getSpaceFromSize = {
+				OOB_MSGTYPE_RESTART = {
 					read_only = false,
 					other_fields = false,
 				},
-				invokeReachChangedHandlers = {
+				OOB_MSGTYPE_SIGNAL_STEP = {
 					read_only = false,
 					other_fields = false,
 				},
-				invokeSizeChangedHandlers = {
+				OOB_MSGTYPE_TELEPORT = {
 					read_only = false,
 					other_fields = false,
 				},
-				invokeSpaceChangedHandlers = {
+				OOB_MSGTYPE_UNDO_LASTSTEP = {
 					read_only = false,
 					other_fields = false,
 				},
-				onChildDeleted = {
+				OOB_MSGTYPE_UPDATEPROTO = {
 					read_only = false,
 					other_fields = false,
 				},
-				onCombatantEffectUpdated = {
+				addDbHandlers = {
 					read_only = false,
 					other_fields = false,
 				},
-				onCurrentDeleted = {
+				addHotkeyHandlers = {
 					read_only = false,
 					other_fields = false,
 				},
-				onCurrentReachChanged = {
+				addLayer = {
 					read_only = false,
 					other_fields = false,
 				},
-				onCurrentSizeChanged = {
+				addMsgHandlers = {
 					read_only = false,
 					other_fields = false,
 				},
-				onCurrentSpaceChanged = {
+				addOneTile = {
+					read_only = false,
+					other_fields = false,
+				},
+				addStep = {
+					read_only = false,
+					other_fields = false,
+				},
+				approvePlannedMovementAllSC = {
+					read_only = false,
+					other_fields = false,
+				},
+				approvePlannedMovementSC = {
+					read_only = false,
+					other_fields = false,
+				},
+				bLoadingSavedWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				calcDistance = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanDatabase = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearAllPropagatedWidgetTables = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearArrows = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearIndicatorsForOne = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearLastArrow = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearMovementIndicators = {
+					read_only = false,
+					other_fields = false,
+				},
+				clientGetOption = {
+					read_only = false,
+					other_fields = false,
+				},
+				consumeMovement = {
+					read_only = false,
+					other_fields = false,
+				},
+				convertFriendlyToRawDist = {
+					read_only = false,
+					other_fields = false,
+				},
+				convertRawToFriendlyDist = {
+					read_only = false,
+					other_fields = false,
+				},
+				createPressStep = {
+					read_only = false,
+					other_fields = false,
+				},
+				deleteLayer = {
+					read_only = false,
+					other_fields = false,
+				},
+				deleteTempTokens = {
+					read_only = false,
+					other_fields = false,
+				},
+				determineBestCandidate = {
+					read_only = false,
+					other_fields = false,
+				},
+				determineGo = {
+					read_only = false,
+					other_fields = false,
+				},
+				determineGoSpeedChange = {
+					read_only = false,
+					other_fields = false,
+				},
+				determineProto = {
+					read_only = false,
+					other_fields = false,
+				},
+				determineRulesetDiag = {
+					read_only = false,
+					other_fields = false,
+				},
+				determineWidgetFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				drawMovementIndicators = {
+					read_only = false,
+					other_fields = false,
+				},
+				fRequestRoll = {
+					read_only = false,
+					other_fields = false,
+				},
+				fhandleCTTokenDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				floadWindowState = {
+					read_only = false,
+					other_fields = false,
+				},
+				fonImageDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				fonWheelHeightHelper = {
+					read_only = false,
+					other_fields = false,
+				},
+				frollTypeInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				fsetPanelValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getAssetName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDistTraveled = {
+					read_only = false,
+					other_fields = false,
+				},
+				getIndicatorVisDefault = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMenuLockDefault = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMoreTargets = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMoreTargetsB = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRoundingPref = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScEnabledDefault = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTokenPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleAddTile = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleCTTokenDropMM = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleCarriedSwitch = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleClearInits = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleClearPropagatedWidgetTables = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleConsumeMovement = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleDragMove = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleHandleSwitch = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleIgnCarriedSwitch = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleImageTraveled = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleImageUndoLast = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleInvisOptionChange = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleKeyedMoveOptionChange = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleKeyedPrefRegistration = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleManualDifficult = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleMoveApproveRequest = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleMovementApproval = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleNewMap = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleProcessTraveled = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleProtoUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleRestart = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleSignalPressStep = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleSpeedChange = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleTeleport = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleTextWidgetPropagation = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleUndoLastStep = {
+					read_only = false,
+					other_fields = false,
+				},
+				isDifficultAllowed = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisibleMM = {
+					read_only = false,
+					other_fields = false,
+				},
+				loadWindowStateMM = {
+					read_only = false,
+					other_fields = false,
+				},
+				markActiveToken = {
+					read_only = false,
+					other_fields = false,
+				},
+				nodeCtDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickReleaseMM = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onCtDelete = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEndWtW = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragMM = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStartWtW = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragTemp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGlobalEffectDeleted = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGlobalEffectUpdated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHotKeyDifficult = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHotKeySpeedType = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHotKeyTravelDistance = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHotKeyUndoLastStep = {
+					read_only = false,
+					other_fields = false,
+				},
+				onImageDropSC = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1667504,40 +1702396,464 @@ stds.sizemattersmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				removeReachChangedHandler = {
+				onLoginMM = {
 					read_only = false,
 					other_fields = false,
 				},
-				removeSizeChangedHandler = {
+				onMoveLimitToggle = {
 					read_only = false,
 					other_fields = false,
 				},
-				removeSpaceChangedHandler = {
+				onMoveMM = {
 					read_only = false,
 					other_fields = false,
 				},
-				resetSize = {
+				onMovePathChangedMM = {
 					read_only = false,
 					other_fields = false,
 				},
-				resetSpaceReach = {
+				onShiftSC = {
 					read_only = false,
 					other_fields = false,
 				},
-				swapSize = {
+				onTabletopInit = {
 					read_only = false,
 					other_fields = false,
 				},
-				swapSpaceReach = {
+				onTargetedUpdateTemp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTokenRefUpdated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheelHeightHelperMM = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWindowOpenedSC = {
+					read_only = false,
+					other_fields = false,
+				},
+				populateRightClickSpeedTypes = {
+					read_only = false,
+					other_fields = false,
+				},
+				populateTokenAssetDirs = {
+					read_only = false,
+					other_fields = false,
+				},
+				populateTypesToNumbers = {
+					read_only = false,
+					other_fields = false,
+				},
+				preApprovePlannedMovement = {
+					read_only = false,
+					other_fields = false,
+				},
+				prepActor = {
+					read_only = false,
+					other_fields = false,
+				},
+				prepAsset = {
+					read_only = false,
+					other_fields = false,
+				},
+				primeCreatures = {
+					read_only = false,
+					other_fields = false,
+				},
+				primeTracker = {
+					read_only = false,
+					other_fields = false,
+				},
+				processEffectDeleted = {
+					read_only = false,
+					other_fields = false,
+				},
+				processEffectUpdated = {
+					read_only = false,
+					other_fields = false,
+				},
+				processEffects = {
+					read_only = false,
+					other_fields = false,
+				},
+				processExtra = {
+					read_only = false,
+					other_fields = false,
+				},
+				processExtraQuantum = {
+					read_only = false,
+					other_fields = false,
+				},
+				processManualDifficult = {
+					read_only = false,
+					other_fields = false,
+				},
+				processTempTokens = {
+					read_only = false,
+					other_fields = false,
+				},
+				processTravelDist = {
+					read_only = false,
+					other_fields = false,
+				},
+				processTravelMulti = {
+					read_only = false,
+					other_fields = false,
+				},
+				processTurnStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				processVariantDiags = {
+					read_only = false,
+					other_fields = false,
+				},
+				propagateTextWidget = {
+					read_only = false,
+					other_fields = false,
+				},
+				recordStepData = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerPrefs = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerToolbarButtons = {
+					read_only = false,
+					other_fields = false,
+				},
+				replaceProto = {
+					read_only = false,
+					other_fields = false,
+				},
+				requestRollMM = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAllTokenRightClicks = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetCreatureDB = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetCreatureForOne = {
+					read_only = false,
+					other_fields = false,
+				},
+				restoreTables = {
+					read_only = false,
+					other_fields = false,
+				},
+				returnToStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				returnTokenToLKGStep = {
+					read_only = false,
+					other_fields = false,
+				},
+				rollTypeInitSC = {
+					read_only = false,
+					other_fields = false,
+				},
+				sIgnorePropagate = {
+					read_only = false,
+					other_fields = false,
+				},
+				sTxtWidgetFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendKeyedMovePref = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBratchPriorityAll = {
+					read_only = false,
+					other_fields = false,
+				},
+				setConstants = {
+					read_only = false,
+					other_fields = false,
+				},
+				setConvFactor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFunctionReplacements = {
+					read_only = false,
+					other_fields = false,
+				},
+				setOptions = {
+					read_only = false,
+					other_fields = false,
+				},
+				setPanelValueSC = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTokenlockPref = {
+					read_only = false,
+					other_fields = false,
+				},
+				signalPressStep = {
+					read_only = false,
+					other_fields = false,
+				},
+				stratifyMovement = {
+					read_only = false,
+					other_fields = false,
+				},
+				tAssetDirs = {
+					read_only = false,
+					other_fields = true,
+				},
+				tShiftTargets = {
+					read_only = false,
+					other_fields = false,
+				},
+				tStarted = {
+					read_only = false,
+					other_fields = true,
+				},
+				tTypesToNumbers = {
+					read_only = false,
+					other_fields = true,
+				},
+				toggleClientApproval = {
+					read_only = false,
+					other_fields = false,
+				},
+				toggleMovementLimitation = {
+					read_only = false,
+					other_fields = false,
+				},
+				toggleScEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				toggleVisibleIndicators = {
+					read_only = false,
+					other_fields = false,
+				},
+				tokenDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				undoLastStep = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateCTEffectsFieldMM = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateDistTraveled = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateProto = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateSpeedWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateTextWidget = {
 					read_only = false,
 					other_fields = false,
 				},
 			},
 		},
-		TokenManagerSM = {
+		WtWCommon = {
 			read_only = false,
 			fields = {
-				getTokenSpace = {
+				OOB_MSGTYPE_NOTIFY_EMPTY = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_REGPREF = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_REQPREF = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_RESET_RIGHTCLICK = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_RESTART_WINDOW = {
+					read_only = false,
+					other_fields = false,
+				},
+				RIGHT_CLICK_TOKEN_SC = {
+					read_only = false,
+					other_fields = false,
+				},
+				RIGHT_CLICK_TOKEN_SPEED_TYPE = {
+					read_only = false,
+					other_fields = false,
+				},
+				aEffectVarMap = {
+					read_only = false,
+					other_fields = true,
+				},
+				catchDirtyCtUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkDataBuildWtW = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanDatabase = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanString = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearTable = {
+					read_only = false,
+					other_fields = false,
+				},
+				convNumToIdNodeName = {
+					read_only = false,
+					other_fields = false,
+				},
+				fcheckDataBuild = {
+					read_only = false,
+					other_fields = false,
+				},
+				getAllImageWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCTList = {
+					read_only = false,
+					other_fields = false,
+				},
+				getClosedWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCompsDataByPattern = {
+					read_only = false,
+					other_fields = false,
+				},
+				getControllingClient = {
+					read_only = false,
+					other_fields = false,
+				},
+				getConversionFactor = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEffectName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEffectNamesByText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getLimitingSpeed = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPreference = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRootCommander = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRootData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRootList = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSpeedTypes = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTextDataInLabel = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVisCtEntries = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleInvalidConvUnits = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleNotifyEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				handlePrefChange = {
+					read_only = false,
+					other_fields = false,
+				},
+				handlePrefRegistration = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleResetRightClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleWindowRestart = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasExtension = {
+					read_only = false,
+					other_fields = false,
+				},
+				isMovementPossible = {
+					read_only = false,
+					other_fields = false,
+				},
+				isSavageWorlds = {
+					read_only = false,
+					other_fields = false,
+				},
+				notifyEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				notifyResetRightClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onCTDelete = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onIdentityActivationWtW = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1667545,21 +1702861,113 @@ stds.sizemattersmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				onReachChanged = {
+				onMenuSelectionToken = {
 					read_only = false,
 					other_fields = false,
 				},
-				onSpaceChanged = {
+				onRecordTypeEventWtW = {
 					read_only = false,
 					other_fields = false,
 				},
-				updateSizeHelper = {
+				onTabletopInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTokenRefUpdated = {
+					read_only = false,
+					other_fields = false,
+				},
+				populateRootList = {
+					read_only = false,
+					other_fields = false,
+				},
+				populateSpeedtypes = {
+					read_only = false,
+					other_fields = false,
+				},
+				printTable = {
+					read_only = false,
+					other_fields = false,
+				},
+				processNewCTOwner = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerPreference = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerTokenRightClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeEffectsByClause = {
+					read_only = false,
+					other_fields = false,
+				},
+				reportError = {
+					read_only = false,
+					other_fields = false,
+				},
+				requestPref = {
+					read_only = false,
+					other_fields = false,
+				},
+				restartWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				restartWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				restoreOtherRightClicks = {
+					read_only = false,
+					other_fields = false,
+				},
+				roundNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendPrefRegistration = {
+					read_only = false,
+					other_fields = false,
+				},
+				setConstants = {
+					read_only = false,
+					other_fields = false,
+				},
+				setWtwDbOwner = {
+					read_only = false,
+					other_fields = false,
+				},
+				t5ESpeedTypes = {
+					read_only = false,
+					other_fields = true,
+				},
+				tRootList = {
+					read_only = false,
+					other_fields = true,
+				},
+				tRulesetSpeedTypes = {
+					read_only = false,
+					other_fields = true,
+				},
+				tSpeedTypes = {
+					read_only = false,
+					other_fields = true,
+				},
+				tidyUnits = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateWtwDbOwner = {
 					read_only = false,
 					other_fields = false,
 				},
 			},
 		},
-		isactive = {
+		check = {
 			read_only = false,
 			fields = {
 				bringToFront = {
@@ -1667567,10 +1702975,6 @@ stds.sizemattersmeandunique = {
 					other_fields = false,
 				},
 				destroy = {
-					read_only = false,
-					other_fields = false,
-				},
-				getDatabaseNode = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1667792,40 +1703196,89 @@ stds.sizemattersmeandunique = {
 				},
 			},
 		},
-	},
-}
-
-stds.spellfailurebmos = {
-	globals = {
-		SpellFailClasses = {
+		contentframe = {
+			read_only = false,
+			fields = {
+			},
+		},
+		header_speed_type = {
 			read_only = false,
 			fields = {
 				onInit = {
 					read_only = false,
 					other_fields = false,
 				},
-				tArcaneClass_HeavyArmor = {
-					read_only = false,
-					other_fields = true,
-				},
-				tArcaneClass_LtArmor = {
-					read_only = false,
-					other_fields = true,
-				},
-				tArcaneClass_MedArmor = {
-					read_only = false,
-					other_fields = true,
-				},
-				tArcaneClass_Shield = {
-					read_only = false,
-					other_fields = true,
-				},
 			},
 		},
-		SpellFailure = {
+		headertraveled = {
 			read_only = false,
 			fields = {
-				arcaneSpellFailure = {
+			},
+		},
+		image_approve_movement = {
+			read_only = false,
+			fields = {
+				addDatabaseEvent = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getKey = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1667833,39 +1703286,47 @@ stds.spellfailurebmos = {
 					read_only = false,
 					other_fields = false,
 				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
 				onInit = {
 					read_only = false,
 					other_fields = false,
 				},
-			},
-		},
-	},
-}
-
-stds.spellformattingimprovementbmos = {
-	globals = {
-		SpellFormatting = {
-			read_only = false,
-			fields = {
-				onClose = {
+				onMenuSelection = {
 					read_only = false,
 					other_fields = false,
 				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		description = {
-			read_only = false,
-			fields = {
-			},
-		},
-		description_full = {
-			read_only = false,
-			fields = {
-				onInit = {
+				onScroll = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1667873,78 +1703334,115 @@ stds.spellformattingimprovementbmos = {
 					read_only = false,
 					other_fields = false,
 				},
-			},
-		},
-	},
-}
-
-stds.temporalfixationmeandunique = {
-	globals = {
-		ActionInitTF = {
-			read_only = false,
-			fields = {
-				onInit = {
+				onVisibilityChanged = {
 					read_only = false,
 					other_fields = false,
 				},
-				performRoll = {
+				onWheel = {
 					read_only = false,
 					other_fields = false,
 				},
-			},
-		},
-		CombatManagerTF = {
-			read_only = false,
-			fields = {
-				buildFixedOverride = {
+				onZoom = {
 					read_only = false,
 					other_fields = false,
 				},
-				buildLinkedOverride = {
+				registerMenuItem = {
 					read_only = false,
 					other_fields = false,
 				},
-				calculateInit = {
+				resetAnchor = {
 					read_only = false,
 					other_fields = false,
 				},
-				customSort = {
+				resetMenuItems = {
 					read_only = false,
 					other_fields = false,
 				},
-				getEffect = {
+				sendToBack = {
 					read_only = false,
 					other_fields = false,
 				},
-				getInitOverride = {
+				setAnchor = {
 					read_only = false,
 					other_fields = false,
 				},
-				isActorToSkipTurn = {
+				setAnchoredHeight = {
 					read_only = false,
 					other_fields = false,
 				},
-				onCombatantEffectUpdated = {
+				setAnchoredWidth = {
 					read_only = false,
 					other_fields = false,
 				},
-				onCombatantInitiativeUpdated = {
+				setBackColor = {
 					read_only = false,
 					other_fields = false,
 				},
-				onInit = {
+				setColor = {
 					read_only = false,
 					other_fields = false,
 				},
-				onTurnEndEvent = {
+				setEnabled = {
 					read_only = false,
 					other_fields = false,
 				},
-				rollStandardEntryInit = {
+				setFrame = {
 					read_only = false,
 					other_fields = false,
 				},
-				rollTypeInitOriginal = {
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setKey = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1667952,12 +1703450,3241 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
 			},
 		},
-		CombatRecordManagerTF = {
+		image_clear_movement_indicators = {
 			read_only = false,
 			fields = {
-				handleCombatAddInitDnD = {
+				addDatabaseEvent = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getKey = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setKey = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		image_separator_sc = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		image_traveled = {
+			read_only = false,
+			fields = {
+				addDatabaseEvent = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getKey = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setKey = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		image_undo_last_step = {
+			read_only = false,
+			fields = {
+				addDatabaseEvent = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getKey = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setKey = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		imagewindow_toolbar = {
+			read_only = false,
+			fields = {
+				updateDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		menubar = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		move_lock = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDefault = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				init = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				notify = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDelete = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDefault = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValueNoEvent = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		reset = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		sc_enabled = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDefault = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				init = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				notify = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDelete = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDefault = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValueNoEvent = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		speed_difficult_toggle = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleDifficultChange = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		speed_type = {
+			read_only = false,
+			fields = {
+				addItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				addItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				clear = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleLabel = {
+					read_only = false,
+					other_fields = false,
+				},
+				cycleValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemDataByValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getItemsData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getOptionItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				getStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValueCount = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValuesData = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasValues = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize = {
+					read_only = false,
+					other_fields = false,
+				},
+				initialize2 = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				loadSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onSourceUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDefaultIndexInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performDisplayParamInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performOptionDataInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceCleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performSourceInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUICleanup = {
+					read_only = false,
+					other_fields = false,
+				},
+				performUIInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				refreshSourceDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				replaceItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				resolveOptionItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				saveSourceData = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDefaultIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDisplayFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIndex = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItemData = {
+					read_only = false,
+					other_fields = false,
+				},
+				setItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				setMetadata = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourceField = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSourcePath = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStringValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateDisplay = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateParameters = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		sub_buttons = {
+			read_only = false,
+			fields = {
+			},
+		},
+		title = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		traveled = {
+			read_only = false,
+			fields = {
+			},
+		},
+		vis_indicators = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDefault = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				init = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				notify = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDelete = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setDefault = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setInitialized = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValueNoEvent = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		warningmsg = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+	},
+}
+
+stds.turboryanhagelstrom = {
+	globals = {
+		TurboActorManager = {
+			read_only = false,
+			fields = {
+				customGetEffects = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1667967,22 +1706694,2148 @@ stds.temporalfixationmeandunique = {
 				},
 			},
 		},
-		OptionsTF = {
+		TurboEffectManager = {
 			read_only = false,
 			fields = {
+				customGetEffectsByType = {
+					read_only = false,
+					other_fields = false,
+				},
+				customHasEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+				customRegisterEffectCompType = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
 				onInit = {
 					read_only = false,
 					other_fields = false,
 				},
 			},
 		},
-		init = {
+		TurboEffectManager2E = {
 			read_only = false,
 			fields = {
-				action = {
+				customGetEffectsByType = {
 					read_only = false,
 					other_fields = false,
 				},
+				customHasEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		TurboEffectManager35E = {
+			read_only = false,
+			fields = {
+				customGetEffectsByType = {
+					read_only = false,
+					other_fields = false,
+				},
+				customHasEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		TurboEffectManager4E = {
+			read_only = false,
+			fields = {
+				customGetEffectsByType = {
+					read_only = false,
+					other_fields = false,
+				},
+				customHasEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		TurboEffectManager5E = {
+			read_only = false,
+			fields = {
+				customGetEffectsByType = {
+					read_only = false,
+					other_fields = false,
+				},
+				customHasEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		TurboEffectManagerPFRPG2 = {
+			read_only = false,
+			fields = {
+				customGetEffectsByType = {
+					read_only = false,
+					other_fields = false,
+				},
+				customHasEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		TurboEffectManagerSFRPG = {
+			read_only = false,
+			fields = {
+				customGetEffectsByType = {
+					read_only = false,
+					other_fields = false,
+				},
+				customHasEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		TurboManager = {
+			read_only = false,
+			fields = {
+				addCombatEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+				getMatchedEffects = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRulesetEffectManager = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTabletopInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeCustomEffectAdded = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeCustomEffectDeleted = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeCustomEffectUpdatedCurrent = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeCustomEffectUpdatedPrevious = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCustomEffectAdded = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCustomEffectDeleted = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCustomEffectUpdatedCurrent = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCustomEffectUpdatedPrevious = {
+					read_only = false,
+					other_fields = false,
+				},
+				toggleTurbo = {
+					read_only = false,
+					other_fields = false,
+				},
+				turboTest = {
+					read_only = false,
+					other_fields = false,
+				},
+				unregisterCombatant = {
+					read_only = false,
+					other_fields = false,
+				},
+				unregisterEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateRegisteredEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+	},
+}
+
+stds.upgradenpcactionsbmos = {
+	globals = {
+		EffectLibraryDescriptions = {
+			read_only = false,
+			fields = {
+				conditionshelp = {
+					read_only = false,
+					other_fields = true,
+				},
+			},
+		},
+		UNPCAbilities = {
+			read_only = false,
+			fields = {
+				array_abilities = {
+					read_only = false,
+					other_fields = true,
+				},
+			},
+		},
+		UpgradeSpells = {
+			read_only = false,
+			fields = {
+				array_modules = {
+					read_only = false,
+					other_fields = true,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		effect_preset_item = {
+			read_only = false,
+			fields = {
+				setEffect = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+	},
+}
+
+stds.walkthiswayfarratto = {
+	globals = {
+		ProneManager = {
+			read_only = false,
+			fields = {
+				OOB_MSGTYPE_CLOSEQUERY = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_MOVEPOSSRESPONSE = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_PRONEQUERY = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_QUERYMOVEPOSS = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkHideousLaughter = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkProne = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeAllProneWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeProneWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				delWTWdataChild = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleCloseProneQuery = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleProneQueryClient = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleQueryMovePossible = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleQueryMoveResponse = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				openProneWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				processTurnStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				queryClient = {
+					read_only = false,
+					other_fields = false,
+				},
+				queryMovePossible = {
+					read_only = false,
+					other_fields = false,
+				},
+				sHoppedUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				sStoodUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendCloseWindowCmd = {
+					read_only = false,
+					other_fields = false,
+				},
+				setOptions = {
+					read_only = false,
+					other_fields = false,
+				},
+				standUp = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		SpeedManager = {
+			read_only = false,
+			fields = {
+				DIFFICULT_TERRAIN = {
+					read_only = false,
+					other_fields = false,
+				},
+				IGN_DIF_TERRAIN = {
+					read_only = false,
+					other_fields = false,
+				},
+				IGN_ENCUMB = {
+					read_only = false,
+					other_fields = false,
+				},
+				IGN_HEAVY = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_CLOSESPEEDWINDOW = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_SPEEDWINDOW = {
+					read_only = false,
+					other_fields = false,
+				},
+				SWIMMING = {
+					read_only = false,
+					other_fields = false,
+				},
+				accommKnownExtsSpeed = {
+					read_only = false,
+					other_fields = false,
+				},
+				addDbHandlers = {
+					read_only = false,
+					other_fields = false,
+				},
+				addEffectByTableWtW = {
+					read_only = false,
+					other_fields = false,
+				},
+				callSpeedCalcEffectDeleted = {
+					read_only = false,
+					other_fields = false,
+				},
+				callSpeedCalcEffectUpdated = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkAllForHeavyItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkFitness = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkInvForHeavyItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearAllItemStrengthHandlers = {
+					read_only = false,
+					other_fields = false,
+				},
+				closeSpeedWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				convertAndRound = {
+					read_only = false,
+					other_fields = false,
+				},
+				faddEffectByTable = {
+					read_only = false,
+					other_fields = false,
+				},
+				fsetExhaustionLevel = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDefaultEffectUnits = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEffectUnits = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRSDefaultGridSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRoundingPref = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleCloseSpeedWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleEncumbUpdated = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleExhaustion = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleSlash = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleSpeedWindowClient = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGlobalEffectDeleted = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGlobalEffectUpdated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoginWtW = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTabletopInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTurnEndWtW = {
+					read_only = false,
+					other_fields = false,
+				},
+				openSpeedWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				parseBaseSpeed = {
+					read_only = false,
+					other_fields = false,
+				},
+				parseSpeedType = {
+					read_only = false,
+					other_fields = false,
+				},
+				populateEncumbranceTable = {
+					read_only = false,
+					other_fields = false,
+				},
+				recalcAllSpeeds = {
+					read_only = false,
+					other_fields = false,
+				},
+				recheckFitness = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeEffectTooHeavy = {
+					read_only = false,
+					other_fields = false,
+				},
+				reparseAllBaseSpeeds = {
+					read_only = false,
+					other_fields = false,
+				},
+				reparseBaseSpeed = {
+					read_only = false,
+					other_fields = false,
+				},
+				reparseBaseSpeedSpecial = {
+					read_only = false,
+					other_fields = false,
+				},
+				reportRootData = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAllCharSheetSpeeds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCharSheetSpeed = {
+					read_only = false,
+					other_fields = false,
+				},
+				setConstants = {
+					read_only = false,
+					other_fields = false,
+				},
+				setExhaustionLevelWtW = {
+					read_only = false,
+					other_fields = false,
+				},
+				setOptions = {
+					read_only = false,
+					other_fields = false,
+				},
+				speedCalculator = {
+					read_only = false,
+					other_fields = false,
+				},
+				toggleCheckItemStr = {
+					read_only = false,
+					other_fields = false,
+				},
+				toggleEncumbTracking = {
+					read_only = false,
+					other_fields = false,
+				},
+				turnStartChecks = {
+					read_only = false,
+					other_fields = false,
+				},
+				undoItemTooHeavy = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateDisplaySpeed = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		WtWCommon = {
+			read_only = false,
+			fields = {
+				OOB_MSGTYPE_NOTIFY_EMPTY = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_REGPREF = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_REQPREF = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_RESET_RIGHTCLICK = {
+					read_only = false,
+					other_fields = false,
+				},
+				OOB_MSGTYPE_RESTART_WINDOW = {
+					read_only = false,
+					other_fields = false,
+				},
+				RIGHT_CLICK_TOKEN_SC = {
+					read_only = false,
+					other_fields = false,
+				},
+				RIGHT_CLICK_TOKEN_SPEED_TYPE = {
+					read_only = false,
+					other_fields = false,
+				},
+				aEffectVarMap = {
+					read_only = false,
+					other_fields = true,
+				},
+				catchDirtyCtUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				checkDataBuildWtW = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanDatabase = {
+					read_only = false,
+					other_fields = false,
+				},
+				cleanString = {
+					read_only = false,
+					other_fields = false,
+				},
+				clearTable = {
+					read_only = false,
+					other_fields = false,
+				},
+				convNumToIdNodeName = {
+					read_only = false,
+					other_fields = false,
+				},
+				fcheckDataBuild = {
+					read_only = false,
+					other_fields = false,
+				},
+				getAllImageWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCTList = {
+					read_only = false,
+					other_fields = false,
+				},
+				getClosedWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCompsDataByPattern = {
+					read_only = false,
+					other_fields = false,
+				},
+				getControllingClient = {
+					read_only = false,
+					other_fields = false,
+				},
+				getConversionFactor = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEffectName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEffectNamesByText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getLimitingSpeed = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPreference = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRootCommander = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRootData = {
+					read_only = false,
+					other_fields = false,
+				},
+				getRootList = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSpeedTypes = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTextDataInLabel = {
+					read_only = false,
+					other_fields = false,
+				},
+				getVisCtEntries = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleInvalidConvUnits = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleNotifyEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				handlePrefChange = {
+					read_only = false,
+					other_fields = false,
+				},
+				handlePrefRegistration = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleResetRightClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				handleWindowRestart = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasExtension = {
+					read_only = false,
+					other_fields = false,
+				},
+				isMovementPossible = {
+					read_only = false,
+					other_fields = false,
+				},
+				isSavageWorlds = {
+					read_only = false,
+					other_fields = false,
+				},
+				notifyEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				notifyResetRightClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onCTDelete = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onIdentityActivationWtW = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelectionToken = {
+					read_only = false,
+					other_fields = false,
+				},
+				onRecordTypeEventWtW = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTabletopInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTokenRefUpdated = {
+					read_only = false,
+					other_fields = false,
+				},
+				populateRootList = {
+					read_only = false,
+					other_fields = false,
+				},
+				populateSpeedtypes = {
+					read_only = false,
+					other_fields = false,
+				},
+				printTable = {
+					read_only = false,
+					other_fields = false,
+				},
+				processNewCTOwner = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerPreference = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerTokenRightClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeEffectsByClause = {
+					read_only = false,
+					other_fields = false,
+				},
+				reportError = {
+					read_only = false,
+					other_fields = false,
+				},
+				requestPref = {
+					read_only = false,
+					other_fields = false,
+				},
+				restartWindow = {
+					read_only = false,
+					other_fields = false,
+				},
+				restartWindows = {
+					read_only = false,
+					other_fields = false,
+				},
+				restoreOtherRightClicks = {
+					read_only = false,
+					other_fields = false,
+				},
+				roundNumber = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendPrefRegistration = {
+					read_only = false,
+					other_fields = false,
+				},
+				setConstants = {
+					read_only = false,
+					other_fields = false,
+				},
+				setWtwDbOwner = {
+					read_only = false,
+					other_fields = false,
+				},
+				t5ESpeedTypes = {
+					read_only = false,
+					other_fields = true,
+				},
+				tRootList = {
+					read_only = false,
+					other_fields = true,
+				},
+				tRulesetSpeedTypes = {
+					read_only = false,
+					other_fields = true,
+				},
+				tSpeedTypes = {
+					read_only = false,
+					other_fields = true,
+				},
+				tidyUnits = {
+					read_only = false,
+					other_fields = false,
+				},
+				updateWtwDbOwner = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		content = {
+			read_only = false,
+			fields = {
+			},
+		},
+		contentframe = {
+			read_only = false,
+			fields = {
+			},
+		},
+		currentSpeed = {
+			read_only = false,
+			fields = {
+			},
+		},
+		dash_button = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onChar = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDeleteUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateLeft = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateRight = {
+					read_only = false,
+					other_fields = false,
+				},
+				onNavigateUp = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onTab = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setCursorPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEmptyText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFont = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLine = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setSelectionPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setUnderline = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		deny = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		label = {
+			read_only = false,
+			fields = {
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		leftanchor = {
+			read_only = false,
+			fields = {
+			},
+		},
+		list = {
+			read_only = false,
+			fields = {
+			},
+		},
+		menubar = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		name = {
+			read_only = false,
+			fields = {
+			},
+		},
+		prone_icon = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		pronequerymsg = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		rightanchor = {
+			read_only = false,
+			fields = {
+			},
+		},
+		speed = {
+			read_only = false,
+			fields = {
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		speed_WtW = {
+			read_only = false,
+			fields = {
 				addSource = {
 					read_only = false,
 					other_fields = false,
@@ -1668345,7 +1709198,53 @@ stds.temporalfixationmeandunique = {
 				},
 			},
 		},
-		init_label = {
+		speed_wtw = {
+			read_only = false,
+			fields = {
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasLink = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLinkUpdated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				setLink = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		speedeffectstitle = {
+			read_only = false,
+			fields = {
+			},
+		},
+		stand = {
 			read_only = false,
 			fields = {
 				bringToFront = {
@@ -1668353,18 +1709252,6 @@ stds.temporalfixationmeandunique = {
 					other_fields = false,
 				},
 				destroy = {
-					read_only = false,
-					other_fields = false,
-				},
-				getCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
-				getFont = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668380,10 +1709267,6 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				getSelectionPosition = {
-					read_only = false,
-					other_fields = false,
-				},
 				getSize = {
 					read_only = false,
 					other_fields = false,
@@ -1668393,14 +1709276,6 @@ stds.temporalfixationmeandunique = {
 					other_fields = false,
 				},
 				getValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				hasFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEmpty = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668416,7 +1709291,7 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				onChar = {
+				onButtonPress = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668429,14 +1709304,6 @@ stds.temporalfixationmeandunique = {
 					other_fields = false,
 				},
 				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteUp = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668460,15 +1709327,7 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				onEnter = {
-					read_only = false,
-					other_fields = false,
-				},
 				onFirstLayout = {
-					read_only = false,
-					other_fields = false,
-				},
-				onGainFocus = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668484,35 +1709343,11 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				onLoseFocus = {
-					read_only = false,
-					other_fields = false,
-				},
 				onMenuSelection = {
 					read_only = false,
 					other_fields = false,
 				},
-				onNavigateDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateLeft = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateRight = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateUp = {
-					read_only = false,
-					other_fields = false,
-				},
 				onScroll = {
-					read_only = false,
-					other_fields = false,
-				},
-				onTab = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668568,23 +1709403,7 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				setCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
 				setEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFont = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668596,7 +1709415,7 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				setLine = {
+				setIcons = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668608,11 +1709427,23 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				setSelectionPosition = {
+				setStateColor = {
 					read_only = false,
 					other_fields = false,
 				},
 				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668624,11 +1709455,11 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				setTooltipText = {
+				setText = {
 					read_only = false,
 					other_fields = false,
 				},
-				setUnderline = {
+				setTooltipText = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668642,29 +1709473,12 @@ stds.temporalfixationmeandunique = {
 				},
 			},
 		},
-		npc_combat = {
+		sub_buttons = {
 			read_only = false,
 			fields = {
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-				update = {
-					read_only = false,
-					other_fields = false,
-				},
 			},
 		},
-		speed = {
-			read_only = false,
-			fields = {
-				getDatabaseNode = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		speed_label = {
+		title = {
 			read_only = false,
 			fields = {
 				bringToFront = {
@@ -1668672,18 +1709486,6 @@ stds.temporalfixationmeandunique = {
 					other_fields = false,
 				},
 				destroy = {
-					read_only = false,
-					other_fields = false,
-				},
-				getCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				getEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
-				getFont = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668699,10 +1709501,6 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				getSelectionPosition = {
-					read_only = false,
-					other_fields = false,
-				},
 				getSize = {
 					read_only = false,
 					other_fields = false,
@@ -1668711,15 +1709509,7 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				getValue = {
-					read_only = false,
-					other_fields = false,
-				},
-				hasFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				isEmpty = {
+				hasIcon = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668735,10 +1709525,6 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				onChar = {
-					read_only = false,
-					other_fields = false,
-				},
 				onClickDown = {
 					read_only = false,
 					other_fields = false,
@@ -1668748,14 +1709534,6 @@ stds.temporalfixationmeandunique = {
 					other_fields = false,
 				},
 				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onDeleteUp = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668779,15 +1709557,7 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				onEnter = {
-					read_only = false,
-					other_fields = false,
-				},
 				onFirstLayout = {
-					read_only = false,
-					other_fields = false,
-				},
-				onGainFocus = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668803,39 +1709573,11 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				onLoseFocus = {
-					read_only = false,
-					other_fields = false,
-				},
 				onMenuSelection = {
 					read_only = false,
 					other_fields = false,
 				},
-				onNavigateDown = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateLeft = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateRight = {
-					read_only = false,
-					other_fields = false,
-				},
-				onNavigateUp = {
-					read_only = false,
-					other_fields = false,
-				},
 				onScroll = {
-					read_only = false,
-					other_fields = false,
-				},
-				onTab = {
-					read_only = false,
-					other_fields = false,
-				},
-				onValueChanged = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668887,23 +1709629,7 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				setCursorPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setEmptyText = {
-					read_only = false,
-					other_fields = false,
-				},
 				setEnabled = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFocus = {
-					read_only = false,
-					other_fields = false,
-				},
-				setFont = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668915,7 +1709641,7 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				setLine = {
+				setIcon = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668924,10 +1709650,6 @@ stds.temporalfixationmeandunique = {
 					other_fields = false,
 				},
 				setScrollPosition = {
-					read_only = false,
-					other_fields = false,
-				},
-				setSelectionPosition = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668947,7 +1709669,205 @@ stds.temporalfixationmeandunique = {
 					read_only = false,
 					other_fields = false,
 				},
-				setUnderline = {
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		windowmenubar_basic = {
+			read_only = false,
+			fields = {
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		windowmenubar_utilitybox = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInstanceCreated = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1668964,41 +1709884,93 @@ stds.temporalfixationmeandunique = {
 	},
 }
 
-stds.turboryanhagelstrom = {
+stds.winnowingpursuitsanathemort = {
 	globals = {
-		TurboActorManager = {
+		ActionsFiltersManager = {
 			read_only = false,
 			fields = {
-				customGetEffects = {
+				bHasExtensionAdvancedCharsheet = {
 					read_only = false,
 					other_fields = false,
 				},
-				onClose = {
+				configureOption = {
+					read_only = false,
+					other_fields = false,
+				},
+				findFilterOption = {
+					read_only = false,
+					other_fields = false,
+				},
+				getFilterOptions = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSchools = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSchoolsFlat = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSchoolsNested = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasExtension = {
+					read_only = false,
+					other_fields = false,
+				},
+				isSpell = {
+					read_only = false,
+					other_fields = false,
+				},
+				isWeapon = {
 					read_only = false,
 					other_fields = false,
 				},
 				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onOptionChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				removeFilterOptionListener = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFilterOptionListener = {
 					read_only = false,
 					other_fields = false,
 				},
 			},
 		},
-		TurboEffectManager = {
+		InventoryFiltersManager = {
 			read_only = false,
 			fields = {
-				customGetEffectsByType = {
+				buildPartyInventoryWP = {
 					read_only = false,
 					other_fields = false,
 				},
-				customHasEffect = {
+				fbuildPartyInventory = {
 					read_only = false,
 					other_fields = false,
 				},
-				customRegisterEffectCompType = {
+				filterOptions = {
 					read_only = false,
 					other_fields = false,
 				},
-				onClose = {
+				findFilterOption = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasExtension = {
+					read_only = false,
+					other_fields = false,
+				},
+				isValuable = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1669006,154 +1709978,7 @@ stds.turboryanhagelstrom = {
 					read_only = false,
 					other_fields = false,
 				},
-			},
-		},
-		TurboEffectManager2E = {
-			read_only = false,
-			fields = {
-				customGetEffectsByType = {
-					read_only = false,
-					other_fields = false,
-				},
-				customHasEffect = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		TurboEffectManager35E = {
-			read_only = false,
-			fields = {
-				customGetEffectsByType = {
-					read_only = false,
-					other_fields = false,
-				},
-				customHasEffect = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		TurboEffectManager4E = {
-			read_only = false,
-			fields = {
-				customGetEffectsByType = {
-					read_only = false,
-					other_fields = false,
-				},
-				customHasEffect = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		TurboEffectManager5E = {
-			read_only = false,
-			fields = {
-				customGetEffectsByType = {
-					read_only = false,
-					other_fields = false,
-				},
-				customHasEffect = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		TurboEffectManagerPFRPG2 = {
-			read_only = false,
-			fields = {
-				customGetEffectsByType = {
-					read_only = false,
-					other_fields = false,
-				},
-				customHasEffect = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		TurboEffectManagerSFRPG = {
-			read_only = false,
-			fields = {
-				customGetEffectsByType = {
-					read_only = false,
-					other_fields = false,
-				},
-				customHasEffect = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
-					read_only = false,
-					other_fields = false,
-				},
-			},
-		},
-		TurboManager = {
-			read_only = false,
-			fields = {
-				addCombatEffect = {
-					read_only = false,
-					other_fields = false,
-				},
-				getMatchedEffects = {
-					read_only = false,
-					other_fields = false,
-				},
-				getRulesetEffectManager = {
-					read_only = false,
-					other_fields = false,
-				},
-				onClose = {
-					read_only = false,
-					other_fields = false,
-				},
-				onInit = {
+				onOptionChanged = {
 					read_only = false,
 					other_fields = false,
 				},
@@ -1669161,104 +1709986,1924 @@ stds.turboryanhagelstrom = {
 					read_only = false,
 					other_fields = false,
 				},
-				registerEffect = {
+				removeFilterOptionListener = {
 					read_only = false,
 					other_fields = false,
 				},
-				removeCustomEffectAdded = {
+				setFilterOptionListener = {
 					read_only = false,
 					other_fields = false,
 				},
-				removeCustomEffectDeleted = {
+				setValueTypes = {
 					read_only = false,
 					other_fields = false,
 				},
-				removeCustomEffectUpdatedCurrent = {
+				tValueTypes = {
 					read_only = false,
-					other_fields = false,
-				},
-				removeCustomEffectUpdatedPrevious = {
-					read_only = false,
-					other_fields = false,
-				},
-				setCustomEffectAdded = {
-					read_only = false,
-					other_fields = false,
-				},
-				setCustomEffectDeleted = {
-					read_only = false,
-					other_fields = false,
-				},
-				setCustomEffectUpdatedCurrent = {
-					read_only = false,
-					other_fields = false,
-				},
-				setCustomEffectUpdatedPrevious = {
-					read_only = false,
-					other_fields = false,
-				},
-				toggleTurbo = {
-					read_only = false,
-					other_fields = false,
-				},
-				turboTest = {
-					read_only = false,
-					other_fields = false,
-				},
-				unregisterCombatant = {
-					read_only = false,
-					other_fields = false,
-				},
-				unregisterEffect = {
-					read_only = false,
-					other_fields = false,
-				},
-				updateRegisteredEffect = {
-					read_only = false,
-					other_fields = false,
+					other_fields = true,
 				},
 			},
 		},
 	},
 }
 
-stds.upgradenpcactionsbmos = {
+stds.zuilinswhisperwindowsfguzuilin = {
 	globals = {
-		EffectLibraryDescriptions = {
+		Zwhisper = {
 			read_only = false,
 			fields = {
-				conditionshelp = {
+				OOB_MSGTYPE_WHISPER = {
 					read_only = false,
-					other_fields = true,
+					other_fields = false,
 				},
-			},
-		},
-		UNPCAbilities = {
-			read_only = false,
-			fields = {
-				array_abilities = {
+				debugIt = {
 					read_only = false,
-					other_fields = true,
+					other_fields = false,
 				},
-			},
-		},
-		UpgradeSpells = {
-			read_only = false,
-			fields = {
-				array_modules = {
+				hideSubOptions = {
 					read_only = false,
-					other_fields = true,
+					other_fields = false,
+				},
+				my_handleWhisper = {
+					read_only = false,
+					other_fields = false,
+				},
+				my_processWhisperHelper = {
+					read_only = false,
+					other_fields = false,
+				},
+				my_sendWhisperToID = {
+					read_only = false,
+					other_fields = false,
+				},
+				old_processWhisperHelper = {
+					read_only = false,
+					other_fields = false,
+				},
+				old_sendWhisperToID = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDialogEnd = {
+					read_only = false,
+					other_fields = false,
 				},
 				onInit = {
 					read_only = false,
 					other_fields = false,
 				},
+				registerOptions = {
+					read_only = false,
+					other_fields = false,
+				},
+				whoAmI = {
+					read_only = false,
+					other_fields = false,
+				},
+				window = {
+					read_only = false,
+					other_fields = false,
+				},
+				zwhisper_gm = {
+					read_only = false,
+					other_fields = false,
+				},
 			},
 		},
-		effect_preset_item = {
+		message_scrollbar = {
 			read_only = false,
 			fields = {
-				setEffect = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		message_text = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEmpty = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onGainFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onLoseFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFocus = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		reply_button = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				getValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onButtonPress = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onValueChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateIcons = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setValue = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		reply_entry = {
+			read_only = false,
+			fields = {
+				getDatabaseNode = {
+					read_only = false,
+					other_fields = false,
+				},
+				onEnter = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		reply_entry_box = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		sender_portrait = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		speak_icon = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		title = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		whisper_chat_bubble = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		whisper_image = {
+			read_only = false,
+			fields = {
+				bringToFront = {
+					read_only = false,
+					other_fields = false,
+				},
+				destroy = {
+					read_only = false,
+					other_fields = false,
+				},
+				getName = {
+					read_only = false,
+					other_fields = false,
+				},
+				getPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				getScrollState = {
+					read_only = false,
+					other_fields = false,
+				},
+				getSize = {
+					read_only = false,
+					other_fields = false,
+				},
+				getTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				hasIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				isEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				isReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				isVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickDown = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClickRelease = {
+					read_only = false,
+					other_fields = false,
+				},
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDoubleClick = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrag = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragEnd = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDragStart = {
+					read_only = false,
+					other_fields = false,
+				},
+				onDrop = {
+					read_only = false,
+					other_fields = false,
+				},
+				onFirstLayout = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHover = {
+					read_only = false,
+					other_fields = false,
+				},
+				onHoverUpdate = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				onMenuSelection = {
+					read_only = false,
+					other_fields = false,
+				},
+				onScroll = {
+					read_only = false,
+					other_fields = false,
+				},
+				onVisibilityChanged = {
+					read_only = false,
+					other_fields = false,
+				},
+				onWheel = {
+					read_only = false,
+					other_fields = false,
+				},
+				onZoom = {
+					read_only = false,
+					other_fields = false,
+				},
+				registerMenuItem = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				resetMenuItems = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendToBack = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredHeight = {
+					read_only = false,
+					other_fields = false,
+				},
+				setAnchoredWidth = {
+					read_only = false,
+					other_fields = false,
+				},
+				setBackColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setColor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setEnabled = {
+					read_only = false,
+					other_fields = false,
+				},
+				setFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setHoverCursor = {
+					read_only = false,
+					other_fields = false,
+				},
+				setIcon = {
+					read_only = false,
+					other_fields = false,
+				},
+				setReadOnly = {
+					read_only = false,
+					other_fields = false,
+				},
+				setScrollPosition = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStateFrame = {
+					read_only = false,
+					other_fields = false,
+				},
+				setStaticBounds = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTabTarget = {
+					read_only = false,
+					other_fields = false,
+				},
+				setTooltipText = {
+					read_only = false,
+					other_fields = false,
+				},
+				setVisible = {
+					read_only = false,
+					other_fields = false,
+				},
+			},
+		},
+		zwhisper_window = {
+			read_only = false,
+			fields = {
+				onClose = {
+					read_only = false,
+					other_fields = false,
+				},
+				onInit = {
+					read_only = false,
+					other_fields = false,
+				},
+				sendReply = {
 					read_only = false,
 					other_fields = false,
 				},
