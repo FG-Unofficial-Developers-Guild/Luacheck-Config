@@ -158,6 +158,7 @@ stds.fg = {
         hasGrid = {read_only = true},
         hasTokens = {read_only = true},
         isImage = {read_only = true},
+        isShortcutPublic = {read_only = true},
         setDistanceBaseUnits = {read_only = true},
         setDistanceDiagMult = {read_only = true},
         setDistanceSuffix = {read_only = true},
@@ -166,6 +167,7 @@ stds.fg = {
         setGridSize = {read_only = true},
         setGridSnap = {read_only = true},
         setGridType = {read_only = true},
+        setShortcutPublic = {read_only = true},
         setTokenLockState = {read_only = true},
         snapToGrid = {read_only = true},
       },
@@ -259,6 +261,10 @@ stds.fg = {
         setString = {read_only = true},
         setUIScale = {read_only = true},
         toggleWindow = {read_only = true},
+        getDiceRollScale = {read_only = true},
+        getDiceTrayScale = {read_only = true},
+        setDiceRollScale = {read_only = true},
+        setDiceTrayScale = {read_only = true},
       },
     },
     Module = {
@@ -304,6 +310,7 @@ stds.fg = {
         approvePlannedMovementAll = {read_only = false},
         cancelPlannedMovement = {read_only = false},
         cancelPlannedMovementAll = {read_only = false},
+        clearEffects = {read_only = false},
         getDistanceBetween = {read_only = false},
         getHeight = {read_only = false},
         getOwner = {read_only = true},
@@ -325,6 +332,7 @@ stds.fg = {
         onHover = {read_only = false},
         onHoverUpdate = {read_only = false},
         onMove = {read_only = false},
+        onMovePathChanged = {read_only = false},
         onScaleChanged = {read_only = false},
         onTargetUpdate = {read_only = false},
         onWheel = {read_only = false},
@@ -475,5 +483,7 @@ stds.fgfunctions = {
     "setUnderline",
     "setValue",
     "setVisible",
+    "getStringValue",
+    "setStringValue"
   }
 }
